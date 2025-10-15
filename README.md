@@ -1,2 +1,3 @@
 # PatchProcessor
-Это для Sketchware pro. Библиотека для патчинга АПК файлов
+Эта библиотека предназначена для Sketchware pro. для патчинга АПК файлов.
+патчи подходят от ApkEditor Pro
